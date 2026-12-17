@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Nei Pedrozo">
+  <!-- Marca provisória: um N em que a última haste é a barra mais alta de um gráfico -->
+  <rect width="48" height="48" rx="12" fill="#0B1533"/>
+  <path d="M10 18h7.5L29.5 38H22l-4.6-7.7V38H10z" fill="#fff"/>
+  <rect x="30.6" y="10" width="7.4" height="28" fill="#DBFF00"/>
+</svg>
